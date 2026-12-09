@@ -9,7 +9,7 @@ It was built for a master's thesis, but nothing in it is specific to one field o
 You need Python 3.10 or newer and a web browser. The app has no other runtime dependency.
 
 ```bash
-git clone https://github.com/Douwe-Rijs/thesis-workbench.git
+git clone https://github.com/Douwe-Rijs/Thesis_Workbench.git
 cd thesis-workbench
 ./start.sh
 ```
