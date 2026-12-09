@@ -1,0 +1,662 @@
+[
+  {
+    "id": "time-management",
+    "title": "Does time management work? A meta-analysis",
+    "authors": [
+      "Brad Aeon",
+      "Aïda Faber",
+      "Alexandra Panaccio"
+    ],
+    "year": 2021,
+    "publication": "PLOS ONE, 16(1), e0245066",
+    "url": "https://doi.org/10.1371/journal.pone.0245066",
+    "doi": "10.1371/journal.pone.0245066",
+    "kind": "peer-reviewed meta-analysis",
+    "verifiedAt": "2026-11-11",
+    "summary": "The authors synthesize 158 eligible studies (53,957 participants) and report moderate relationships between time management and job performance, academic achievement, and well-being. They define time management through structuring, protecting, and adapting time.",
+    "supports": [
+      {
+        "claim": "A planned schedule and regular adjustment are reasonable components of a thesis workflow.",
+        "directEvidence": "The article describes time management as structuring, protecting, and adapting time; its abstract reports moderate relationships with academic achievement and well-being.",
+        "locator": "Introduction, definition of time management; Abstract; Discussion and Conclusion"
+      },
+      {
+        "claim": "A weekly review can be used to revise the plan when circumstances change.",
+        "directEvidence": "The paper's definition explicitly includes adapting time to changing conditions and evaluating one's schedule.",
+        "locator": "Introduction, definition and measurement of time management"
+      }
+    ],
+    "limits": [
+      "The reported relationships are not a thesis-specific causal test of a planner application or a particular weekly routine.",
+      "The authors note variation across measures and outcomes; treat these findings as modest support for structured planning, not a guarantee of productivity or completion."
+    ],
+    "capture": {
+      "path": "research/captures/01-aeon-faber-panaccio-plos.html",
+      "retrievedFromUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245066",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 291694,
+      "sha256": "4d1d383ad81a60fab7f9f3251fb1fd18ac5c45e69d408f478ec136c7ea456dbe",
+      "evidenceContent": "Publisher page with article metadata, abstract, methods, results, discussion, and conclusion."
+    },
+    "evidenceKind": "empirical",
+    "browserVerification": {
+      "id": "time-management",
+      "title": "Does time management work? A meta-analysis",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245066",
+      "tabId": 1686573043,
+      "scope": [
+        "Metadata, abstract, definition, methods, and academic-performance discussion"
+      ],
+      "pageTextWasTruncated": true,
+      "returnedCharacters": 28500,
+      "reportedTotalCharacters": 68402,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    }
+  },
+  {
+    "id": "implementation-intentions",
+    "title": "Implementation intentions: Strong effects of simple plans",
+    "authors": [
+      "Peter M. Gollwitzer"
+    ],
+    "year": 1999,
+    "publication": "American Psychologist, 54(7), 493–503",
+    "url": "https://doi.org/10.1037/0003-066X.54.7.493",
+    "doi": "10.1037/0003-066X.54.7.493",
+    "kind": "peer-reviewed review article",
+    "verifiedAt": "2026-11-11",
+    "summary": "Gollwitzer reviews a research program on implementation intentions: plans that connect an anticipated situation or cue to a selected goal-directed response, often expressed as an if–then plan.",
+    "supports": [
+      {
+        "claim": "Turn a vague intention to work into a specific cue-and-action plan.",
+        "directEvidence": "The paper explains that implementation intentions link anticipated critical situations to goal-directed responses and can make action initiation more immediate when the cue occurs.",
+        "locator": "PDF pp. 1–2 (journal pages 493–494); opening summary and “Preparing Goal Pursuit”"
+      },
+      {
+        "claim": "Use scheduled work blocks with an explicit first action and a response to a predictable obstacle.",
+        "directEvidence": "The review discusses specifying when, where, and how a behavior will be performed, and how pre-decisions can reduce deliberation at the moment of action.",
+        "locator": "PDF pp. 2–3 (journal pages 494–495)"
+      }
+    ],
+    "limits": [
+      "This is a 1999 review article, not a contemporary systematic review or a direct trial of thesis-planning software.",
+      "The reported research spans behaviors and populations beyond MSc research; transfer to this thesis workflow is a practical hypothesis, not a demonstrated effect size."
+    ],
+    "capture": {
+      "path": "research/captures/02-gollwitzer-implementation-intentions.pdf",
+      "retrievedFromUrl": "https://kops.uni-konstanz.de/server/api/core/bitstreams/14cc2a36-5f01-4dc1-b9ca-f2d0ca0c8930/content",
+      "httpStatus": 200,
+      "mediaType": "application/pdf",
+      "bytes": 1686611,
+      "sha256": "cb6c662aa5c768432ef9693b3ef6147e1fe0744053482d734d99b846daa7bee5",
+      "evidenceContent": "Institutional-repository copy of the article; the citation in the thesis should use the original DOI above."
+    },
+    "evidenceKind": "empirical"
+  },
+  {
+    "id": "kanban",
+    "title": "The Kanban Guide",
+    "authors": [
+      "John Coleman",
+      "Daniel Vacanti",
+      "Colleen Johnson",
+      "Prateek Singh",
+      "Julia Wester",
+      "Christian Neverdal",
+      "Magdalena Firlit",
+      "Tom Gilb",
+      "Steve Tendon"
+    ],
+    "year": 2025,
+    "publication": "Version v2025.5, May 2025",
+    "url": "https://kanbanguides.org/the-kanban-guide/",
+    "doi": null,
+    "kind": "official practical guide",
+    "verifiedAt": "2026-11-11",
+    "summary": "The guide defines Kanban around visualizing and actively managing workflow, limiting work in progress, and improving the workflow. It names WIP, throughput, work-item age, and cycle time as minimum flow metrics.",
+    "supports": [
+      {
+        "claim": "Make thesis work visible and define what counts as started and finished.",
+        "directEvidence": "The Definition of Workflow describes work-item types, workflow states, start and finish points, WIP control, explicit policies, and a service-level expectation.",
+        "locator": "“Defining and Visualizing the Workflow”"
+      },
+      {
+        "claim": "Limit concurrent active work and review flow rather than judging progress only by a long task list.",
+        "directEvidence": "The guide defines WIP as started but unfinished work and lists WIP, throughput, work-item age, and cycle time as its minimum flow metrics.",
+        "locator": "“Actively Managing Items in a Workflow”; “Flow Metrics”"
+      }
+    ],
+    "limits": [
+      "The guide does not prescribe a thesis-specific WIP number or a weekly review cadence.",
+      "It is practical guidance, not evidence that a particular Kanban configuration improves thesis outcomes."
+    ],
+    "capture": {
+      "path": "research/captures/04-kanban-guide.html",
+      "retrievedFromUrl": "https://kanbanguides.org/english/",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 44943,
+      "sha256": "504f00ab5350973c98afe972894b7de681c745970214ea08621f8072f4d7ddcd",
+      "evidenceContent": "Official full-text guide page; canonical URL resolves to the URL above."
+    },
+    "evidenceKind": "guidance",
+    "browserVerification": {
+      "id": "kanban",
+      "title": "The Kanban Guide (May 2025)",
+      "url": "https://kanbanguides.org/the-kanban-guide/",
+      "tabId": 1686573046,
+      "scope": [
+        "Full visible guide, including flow metrics"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    }
+  },
+  {
+    "id": "literature-matrix",
+    "title": "Literature Reviews",
+    "authors": [
+      "UNC Writing Center"
+    ],
+    "year": null,
+    "publication": "The Writing Center, University of North Carolina at Chapel Hill",
+    "url": "https://writingcenter.unc.edu/tips-and-tools/literature-reviews/",
+    "doi": null,
+    "kind": "official university writing guidance",
+    "verifiedAt": "2026-11-11",
+    "summary": "The guide distinguishes summary from synthesis and explains that a literature review usually organizes and combines ideas, themes, and debates rather than presenting a sequence of isolated source summaries.",
+    "supports": [
+      {
+        "claim": "Capture source findings in a way that supports comparison and synthesis.",
+        "directEvidence": "The guide describes synthesis as reorganizing information, combining interpretations, and tracing themes or debates.",
+        "locator": "“What is a literature review, then?”"
+      },
+      {
+        "claim": "Group the literature around the emerging argument or themes.",
+        "directEvidence": "The guide recommends looking at review models to identify themes and possible ways to organize a review.",
+        "locator": "“Find models”; “Organizing your literature review”"
+      }
+    ],
+    "limits": [
+      "This is general university writing guidance, not a mandated matrix template or a tested research-management intervention.",
+      "It does not define the fields that should be used for this project's literature extraction."
+    ],
+    "capture": {
+      "path": "research/captures/03-unc-literature-review.html",
+      "retrievedFromUrl": "https://writingcenter.unc.edu/tips-and-tools/literature-reviews/",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 133377,
+      "sha256": "4a0a5c6648bd664cd1d62b5c42a499b4f6359ad4fbef7bac66c1ded13c41e8ab",
+      "evidenceContent": "Official university page with substantive text on synthesis, themes, and review organization."
+    },
+    "evidenceKind": "guidance",
+    "browserVerification": {
+      "id": "literature-matrix",
+      "title": "Literature Reviews",
+      "url": "https://writingcenter.unc.edu/tips-and-tools/literature-reviews/",
+      "tabId": 1686573048,
+      "scope": [
+        "Definition, synthesis, organization, and the first writing-strategy sections"
+      ],
+      "pageTextWasTruncated": true,
+      "returnedCharacters": 16500,
+      "reportedTotalCharacters": 20662,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    }
+  },
+  {
+    "id": "zotero",
+    "title": "Collections and Tags",
+    "authors": [
+      "Zotero Documentation"
+    ],
+    "year": null,
+    "publication": "Zotero official documentation",
+    "url": "https://www.zotero.org/support/collections_and_tags",
+    "doi": null,
+    "kind": "official product documentation",
+    "verifiedAt": "2026-11-11",
+    "summary": "Zotero supports hierarchical collections and cross-cutting tags. One item can be in multiple collections without being duplicated; tags can describe topics, methods, status, or workflow.",
+    "supports": [
+      {
+        "claim": "Use Zotero as the canonical bibliographic library and classify papers by research question or theme.",
+        "directEvidence": "The documentation states that items can belong to multiple collections and subcollections, and tags can describe topics, methods, status, or workflow.",
+        "locator": "“Collections and Tags”; “The Zotero Collections Model”"
+      },
+      {
+        "claim": "Avoid duplicating a paper record just to associate it with more than one research question.",
+        "directEvidence": "Multiple collection membership does not duplicate an item; tags transfer between libraries, while collection placements do not.",
+        "locator": "“The Zotero Collections Model”; “Tags”"
+      }
+    ],
+    "limits": [
+      "This page documents library organization, not milestone scheduling, experiment tracking, or a thesis-specific evidence matrix.",
+      "Collection placement is not portable when copying items between Zotero libraries, according to the same documentation."
+    ],
+    "capture": {
+      "path": "research/captures/04-zotero-collections-tags.html",
+      "retrievedFromUrl": "https://www.zotero.org/support/collections_and_tags",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 54481,
+      "sha256": "78ef5635ef36ed1326f9f96e20df1db2c62ee753ccee7eb83f278acb0c90692f",
+      "evidenceContent": "Official documentation text on collections, subcollections, tagging, and portability."
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "obsidian",
+    "title": "How Obsidian stores data",
+    "authors": [
+      "Obsidian Help"
+    ],
+    "year": null,
+    "publication": "Obsidian official help",
+    "url": "https://help.obsidian.md/Files+and+folders/How+Obsidian+stores+data",
+    "doi": null,
+    "kind": "official product documentation",
+    "verifiedAt": "2026-11-11",
+    "summary": "Obsidian stores notes as Markdown plain-text files in a vault that is a folder on the local file system. Other editors and file managers can edit those files; the help page also describes optional sync services.",
+    "supports": [
+      {
+        "claim": "Obsidian is a reasonable optional home for freeform, linkable working notes when plain files are preferred.",
+        "directEvidence": "The help page says vault notes are Markdown plain text in a local folder and can be edited with other text editors and file managers.",
+        "locator": "“How Obsidian stores data”; “Vault settings”"
+      }
+    ],
+    "limits": [
+      "This page describes storage, not a complete research workflow, reference manager, or project-planning method.",
+      "A separate convention would be needed to keep structured task, source, and experiment records consistent."
+    ],
+    "capture": {
+      "path": "research/captures/05-obsidian-data-storage.md",
+      "retrievedFromUrl": "https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Files%20and%20folders/How%20Obsidian%20stores%20data.md",
+      "httpStatus": 200,
+      "mediaType": "text/markdown",
+      "bytes": 3473,
+      "sha256": "add03088da7be4ab2fd364918c17b006d646eafedffada5440db83217f6942e6",
+      "evidenceContent": "Substantive Markdown page linked by the official help page; the HTML shell capture is retained separately."
+    },
+    "additionalCapture": {
+      "title": "Obsidian Help page shell",
+      "path": "research/captures/05-obsidian-data-storage.html",
+      "retrievedFromUrl": "https://help.obsidian.md/Files+and+folders/How+Obsidian+stores+data",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 2867,
+      "sha256": "a56a34d19f85fab8a6e74d7aed74ad6dab5d346353676fed1841de84d74a425e",
+      "evidenceContent": "Client-rendered shell linking to the substantive Markdown capture above."
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "trello",
+    "title": "Create a board",
+    "authors": [
+      "Atlassian Support"
+    ],
+    "year": null,
+    "publication": "Trello official documentation",
+    "url": "https://support.atlassian.com/trello/docs/creating-a-new-board/",
+    "doi": null,
+    "kind": "official product documentation",
+    "verifiedAt": "2026-11-11",
+    "summary": "Trello organizes work on boards using lists and cards. The official guide explains that lists contain cards, cards can move between lists, and lists can be rearranged.",
+    "supports": [
+      {
+        "claim": "Trello is a straightforward prebuilt visual workflow for moving tasks across named states.",
+        "directEvidence": "The documentation describes adding lists to a board, lists containing cards, moving cards between lists, and rearranging lists.",
+        "locator": "“Add a list to a board”"
+      },
+      {
+        "claim": "A thesis kanban board can show queued, active, blocked, and completed work.",
+        "directEvidence": "The documented board/list/card structure provides the visual units needed to represent task states.",
+        "locator": "“Add a list to a board”; “Create a board”"
+      }
+    ],
+    "limits": [
+      "The cited documentation establishes board mechanics, not thesis-specific source extraction, experiment provenance, or a recommended WIP threshold.",
+      "The comparison describes documented features and does not claim independent usability or efficacy testing."
+    ],
+    "capture": {
+      "path": "research/captures/06-trello-board.html",
+      "retrievedFromUrl": "https://support.atlassian.com/trello/docs/adding-lists-to-a-board/",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 373752,
+      "sha256": "d11c4426347a3ead8c3de2857cd7e05a5bec8a787020d21b99194e528d63431e",
+      "evidenceContent": "Official help article covering board creation, lists, and cards."
+    },
+    "additionalOfficialCapture": {
+      "title": "Getting started with Trello",
+      "url": "https://www.trello.com/guide",
+      "path": "research/captures/08-trello-guide.html",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 903328,
+      "sha256": "74c8416ac80297947ef0200f663e7c94400df0d2a0ac2ba574975df053eca8fb",
+      "evidenceContent": "Official guide index covering boards, projects, integrations, views, and automation."
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "notion",
+    "title": "Intro to databases in Notion",
+    "authors": [
+      "Notion Help"
+    ],
+    "year": null,
+    "publication": "Notion official help center",
+    "url": "https://www.notion.com/help/intro-to-databases",
+    "doi": null,
+    "kind": "official product documentation",
+    "verifiedAt": "2026-11-11",
+    "summary": "Notion databases hold pages with customizable properties and multiple views, and can link related databases to show information together.",
+    "supports": [
+      {
+        "claim": "A configured Notion workspace can represent tasks, sources, milestones, and experiments as related structured records.",
+        "directEvidence": "The documentation describes database items as pages, configurable properties such as status and due date, multiple views, and linked databases.",
+        "locator": "“Intro to databases”; sections on properties, views, and linked databases"
+      }
+    ],
+    "limits": [
+      "The documentation describes product capabilities, not research-specific defaults or evidence that a Notion workspace improves thesis outcomes.",
+      "The source does not compare the time needed to configure and maintain such a workspace with a purpose-built local planner."
+    ],
+    "capture": {
+      "path": "research/captures/07-notion-databases.html",
+      "retrievedFromUrl": "https://www.notion.com/help/intro-to-databases",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 844571,
+      "sha256": "4865b62437e1adf1d48e72f69e58e092397c79e923e9df9e8485d7fd92fbb908",
+      "evidenceContent": "Official database guide with substantive sections on pages, properties, views, and linked data."
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "overleaf",
+    "title": "Bibliography management with bibtex",
+    "authors": [
+      "Overleaf Documentation"
+    ],
+    "year": null,
+    "publication": "Overleaf official documentation",
+    "url": "https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex",
+    "doi": null,
+    "kind": "official product documentation",
+    "verifiedAt": "2026-11-11",
+    "summary": "Overleaf documents bibliography workflows based on BibTeX and .bib files and describes importing a bibliography from Zotero into an Overleaf project.",
+    "supports": [
+      {
+        "claim": "Keep manuscript drafting and citation rendering in Overleaf while Zotero remains the reference library.",
+        "directEvidence": "The documentation describes importing from Zotero and other reference services as a .bib file in an Overleaf project.",
+        "locator": "“How/where do I actually get those .bib files?”; “Export from reference library services”"
+      }
+    ],
+    "limits": [
+      "This guide covers bibliography workflow, not thesis project management, time planning, source synthesis, or experiment tracking.",
+      "BibTeX or .bib import keeps the writing/reference connection; it does not by itself link an extracted claim to a research question or experiment."
+    ],
+    "capture": {
+      "path": "research/captures/09-overleaf-bibtex.html",
+      "retrievedFromUrl": "https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex",
+      "httpStatus": 200,
+      "mediaType": "text/html",
+      "bytes": 98010,
+      "sha256": "0d47707ea60ce5dc0a40e66f4e42850126ac4b6521008dc9e89a102fcd2bb817",
+      "evidenceContent": "Official guide with direct instructions on .bib files and Zotero import."
+    },
+    "evidenceKind": "guidance",
+    "browserVerification": {
+      "id": "overleaf",
+      "title": "Bibliography management with bibtex",
+      "url": "https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex",
+      "tabId": 1686573066,
+      "scope": [
+        "Full visible documentation after a second read"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    }
+  },
+  {
+    "id": "delft-programme",
+    "title": "MSc Robotics: Programme",
+    "authors": [
+      "TU Delft"
+    ],
+    "year": null,
+    "url": "https://www.tudelft.nl/en/education/programmes/masters/robotics/msc-robotics/programme",
+    "doi": null,
+    "kind": "official university guidance",
+    "evidenceKind": "guidance",
+    "verifiedAt": "2026-11-11",
+    "summary": "The second year includes 10 EC Literature Research and a 35 EC Thesis.",
+    "supports": [],
+    "limits": [
+      "The programme page does not confirm this student’s calendar or committee dates."
+    ],
+    "browserVerification": {
+      "id": "delft-programme",
+      "title": "MSc Robotics: Programme",
+      "url": "https://www.tudelft.nl/en/education/programmes/masters/robotics/msc-robotics/programme",
+      "tabId": 1686573071,
+      "scope": [
+        "Visible programme text after selecting Second year"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    }
+  },
+  {
+    "id": "delft-thesis",
+    "title": "MSc Thesis & Graduation",
+    "authors": [
+      "TU Delft"
+    ],
+    "year": null,
+    "url": "https://www.tudelft.nl/en/student/me-student-portal/education/masters-programmes-me/msc-thesis-graduation",
+    "doi": null,
+    "kind": "official university guidance",
+    "evidenceKind": "guidance",
+    "verifiedAt": "2026-11-11",
+    "summary": "The general ME timeline lists kick-off week 1, mid-term week 13, green light week 23, and final presentation/defence week 27; it asks for research objectives, a thesis outline, a complete draft, and accessible data/models.",
+    "supports": [],
+    "limits": [
+      "General faculty guidance differs from the supplied 35-week proposal. Confirm Robotics requirements and actual dates in MyCase/Brightspace."
+    ]
+  },
+  {
+    "id": "zotero-reader",
+    "title": "Zotero PDF Reader and Note Editor",
+    "authors": [
+      "Zotero Documentation"
+    ],
+    "year": null,
+    "publication": "Zotero official documentation",
+    "url": "https://www.zotero.org/support/pdf_reader",
+    "doi": null,
+    "kind": "official product documentation",
+    "updatedAt": "2026-05-05",
+    "summary": "Annotations added to Zotero notes can retain a citation and a link to the exact PDF page. Built-in annotations live in the Zotero database; exported PDFs need embedded annotations for portable highlights.",
+    "supports": [
+      {
+        "claim": "Preserve the original evidence context while writing synthesis notes.",
+        "directEvidence": "Annotations added to notes will automatically include links back to the PDF page as well as citations that you can later add to a Word, LibreOffice, or Google Docs document with one of the word processor plugins.",
+        "locator": "Adding Annotations to Notes"
+      },
+      {
+        "claim": "Export embedded annotations before attaching an annotated copy outside Zotero.",
+        "directEvidence": "Note that annotations created in the built-in PDF reader are stored in the Zotero database, so they won’t be visible in external PDF readers unless you export a PDF with embedded annotations.",
+        "locator": "Using an External PDF Reader"
+      }
+    ],
+    "limits": [
+      "This documents Zotero functionality, not the academic effectiveness of the custom planner."
+    ],
+    "verifiedAt": "2026-11-11",
+    "capture": {
+      "path": "research/captures/browser-2026-11-11-zotero-reader.txt",
+      "mediaType": "text/plain",
+      "bytes": 634,
+      "sha256": "645e69c089d55d24f17ea50aa7aeb99c9e6754e93b5ad4d294089137bbf90d6d",
+      "contentScope": "Selected verified excerpts from visible page text"
+    },
+    "browserVerification": {
+      "id": "zotero-reader",
+      "title": "Zotero PDF Reader and Note Editor",
+      "url": "https://www.zotero.org/support/pdf_reader",
+      "tabId": 1686573050,
+      "scope": [
+        "Full visible documentation"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "notion-thesis-planning",
+    "title": "Thesis planning",
+    "authors": [
+      "Notion"
+    ],
+    "year": null,
+    "publication": "Notion Marketplace",
+    "url": "https://www.notion.com/templates/thesis-planning",
+    "doi": null,
+    "kind": "official template listing",
+    "summary": "A prebuilt thesis homepage describing source notes, search, drafting, topic planning, and a due-date timeline.",
+    "supports": [
+      {
+        "claim": "A prebuilt alternative can bundle thesis sources, notes, drafting, and dates.",
+        "directEvidence": "Keep a full list of sources bundled neatly with your notes on each one (all quickly searchable). And stay on track with a timeline of due dates, where you can also draft all your content — all in the same space.",
+        "locator": "About this template"
+      }
+    ],
+    "limits": [
+      "Marketplace feature descriptions were inspected; template duplication, pricing, account limits, portability, and efficacy were not tested.",
+      "Ratings were not treated as academic evidence."
+    ],
+    "verifiedAt": "2026-11-11",
+    "capture": {
+      "path": "research/captures/browser-2026-11-11-notion-thesis-planning.txt",
+      "mediaType": "text/plain",
+      "bytes": 436,
+      "sha256": "5257cd50a54b20e43cc913c061da10a1d6999daf4573bb129eacedcb0e156a4e",
+      "contentScope": "Selected verified excerpts from visible page text"
+    },
+    "browserVerification": {
+      "id": "notion-thesis-planning",
+      "title": "Thesis planning",
+      "url": "https://www.notion.com/templates/thesis-planning",
+      "tabId": 1686573054,
+      "scope": [
+        "Full visible marketplace listing"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "notion-thesis-planner",
+    "title": "The Thesis Planner",
+    "authors": [
+      "vantezzen"
+    ],
+    "year": null,
+    "publication": "Notion Marketplace",
+    "url": "https://www.notion.com/templates/the-thesis-planner",
+    "doi": null,
+    "kind": "creator template listing",
+    "summary": "A creator’s template describing a task board with epics/subtasks, Gantt views, literature notes, follow-up research, supervisor feedback, and proofreading pages.",
+    "supports": [
+      {
+        "claim": "The listing is a concrete example of a packaged thesis workflow.",
+        "directEvidence": "For the kanban database you have a few different views to show the board itself, an overview of your status and a Gantt chart.",
+        "locator": "Kanban"
+      },
+      {
+        "claim": "Follow-up questions can be captured during reading for later investigation.",
+        "directEvidence": "While reading literature you often have moments of “I should research more into that topic” or “I’ve read that author’s name multiple times now, I should investigate their other papers”.",
+        "locator": "To Research"
+      }
+    ],
+    "limits": [
+      "The creator’s workflow is descriptive guidance, not an independently validated intervention.",
+      "Template duplication, price, account constraints, and licensing terms were not assessed."
+    ],
+    "verifiedAt": "2026-11-11",
+    "capture": {
+      "path": "research/captures/browser-2026-11-11-notion-thesis-planner.txt",
+      "mediaType": "text/plain",
+      "bytes": 550,
+      "sha256": "1db0a853d672c846e10e2cf24eb364809288d923ab5d4c6572bdac8ea7f084c7",
+      "contentScope": "Selected verified excerpts from visible page text"
+    },
+    "browserVerification": {
+      "id": "notion-thesis-planner",
+      "title": "The Thesis Planner",
+      "url": "https://www.notion.com/templates/the-thesis-planner",
+      "tabId": 1686573064,
+      "scope": [
+        "Full visible creator listing"
+      ],
+      "pageTextWasTruncated": false,
+      "verifiedAt": "2026-11-11",
+      "method": "Browser MCP",
+      "navigationOk": true,
+      "tabClosed": true
+    },
+    "evidenceKind": "guidance"
+  },
+  {
+    "id": "scientific-computing",
+    "title": "Good enough practices in scientific computing",
+    "authors": ["Greg Wilson", "Jennifer Bryan", "Karen Cranston", "Justin Kitzes", "Lex Nederbragt", "Tracy K. Teal"],
+    "year": 2017,
+    "publication": "PLOS Computational Biology, 13(6), e1005510",
+    "url": "https://doi.org/10.1371/journal.pcbi.1005510",
+    "doi": "10.1371/journal.pcbi.1005510",
+    "kind": "peer-reviewed perspective article",
+    "evidenceKind": "guidance",
+    "verifiedAt": "2026-11-16",
+    "summary": "Practical recommendations for preserving raw data, documenting processing steps, organizing project artifacts, tracking changes and maintaining a manuscript audit trail.",
+    "supports": [
+      {
+        "claim": "Keep experimental records, their artifacts and manuscript reasoning traceable.",
+        "directEvidence": "The paper recommends recording data-processing steps, retaining raw and intermediate products, organizing files by purpose, and tracking project and manuscript changes.",
+        "locator": "Data management, recommendation 1e; Project organization, recommendations 4a–4f; Box 1, Tracking changes and Manuscripts"
+      }
+    ],
+    "limits": [
+      "This is practical scientific-computing guidance, not a controlled evaluation of a thesis dashboard.",
+      "It supports provenance and organization; the particular question, synthesis and chapter links are design choices for this workspace."
+    ]
+  }
+]

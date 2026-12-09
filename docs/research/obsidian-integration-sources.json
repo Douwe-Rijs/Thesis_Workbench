@@ -1,0 +1,55 @@
+[
+  {
+    "title": "Internal links",
+    "authors": "Obsidian",
+    "kind": "authoritative product documentation",
+    "url": "https://help.obsidian.md/links",
+    "publishedMarkdown": "https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Linking%20notes%20and%20files/Internal%20links.md",
+    "verifiedAt": "2026-11-17",
+    "capture": "research/captures/obsidian-internal-links-2026-11-17.md",
+    "sha256": "0256da27a66e45d1d8daeaae3249c0bd502429965a46af951ef5c6cd1b3ff891",
+    "supports": [
+      "Wikilinks and display aliases",
+      "Attachments require their actual extension",
+      "Safe link destinations"
+    ],
+    "limits": [
+      "Does not specify a dashboard synchronization contract"
+    ]
+  },
+  {
+    "title": "Properties",
+    "authors": "Obsidian",
+    "kind": "authoritative product documentation",
+    "url": "https://help.obsidian.md/properties",
+    "publishedMarkdown": "https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Editing%20and%20formatting/Properties.md",
+    "verifiedAt": "2026-11-17",
+    "capture": "research/captures/obsidian-properties-2026-11-17.md",
+    "sha256": "75c85e422f5e2b17c9c8fe9125b6c9b4159fd6635cefbbef6b72c3272b623db6",
+    "supports": [
+      "YAML or JSON note properties",
+      "Quoted links and lists",
+      "Nested properties are not supported by the property editor"
+    ],
+    "limits": [
+      "Does not validate thesis claims or bibliographic metadata"
+    ]
+  },
+  {
+    "title": "Manage vaults",
+    "authors": "Obsidian",
+    "kind": "authoritative product documentation",
+    "url": "https://help.obsidian.md/manage-vaults",
+    "publishedMarkdown": "https://publish-01.obsidian.md/access/f786db9fac45774fa4f0d8112e232d67/Files%20and%20folders/Manage%20vaults.md",
+    "verifiedAt": "2026-11-17",
+    "capture": "research/captures/obsidian-manage-vaults-2026-11-17.md",
+    "sha256": "c57c9d0d93ce60b805a0419584ff3aa7ecd2a35315e6c79c81207aab60585ee3",
+    "supports": [
+      "Open an existing folder as a vault",
+      "Vault configuration is stored separately"
+    ],
+    "limits": [
+      "Does not define refresh or two-way synchronization for this app"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "thesis-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Local thesis planning and research workspace; no runtime npm dependencies.",
+  "scripts": {
+    "check": "node --check app/app.js && node --check app/lib.js && node --check app/forms.js && node --check app/views.js && node --check app/synthesis.js && node --check app/knowledge-model.js && node --check app/knowledge.js && node --check app/scroll.js && node --check app/tour.js && node --check app/tour-content.js && node --check app/tour-layout.js && node --check app/proposal.js && node --check app/search-import.js && node --check app/search-run.js && node --check app/search-screen.js && node --check app/setup.js",
+    "test:parsers": "node tests/test_parsers.mjs",
+    "test:flow": "node tests/test_flow.mjs",
+    "test:synthesis": "node tests/test_synthesis.mjs",
+    "test:knowledge": "node tests/test_knowledge.mjs && node tests/test_knowledge_links.mjs",
+    "test:tour": "node tests/test_tour_content.mjs && node tests/test_tour_layout.mjs && node tests/test_scroll.mjs",
+    "test:proposal": "node tests/test_proposal.mjs",
+    "test:search-import": "node tests/test_search_import.mjs",
+    "test:search-editor": "node tests/test_search_editor.mjs",
+    "test:search-screen": "node tests/test_search_screen.mjs",
+    "test:literature-tools": "node tests/test_literature_tools.mjs"
+  }
+}

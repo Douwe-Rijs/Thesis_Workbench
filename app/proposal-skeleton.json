@@ -1,0 +1,65 @@
+[
+  {
+    "id": "proposal-howto",
+    "title": "How to use this document",
+    "body": "This is your **working proposal**. Replace the prompts in each section with your own text. Edit, add, reorder or delete sections as your thinking changes.\n\nEach section carries a mark: **original** (text copied from a submitted proposal), **revised** (an original section you changed since) or **new**. If you have a formal, submitted proposal, paste its text here section by section, mark it original, and keep the file itself somewhere safe.\n\nWrite {OPEN} or {ASSUMPTION} where something is not decided.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s1",
+    "title": "1. Summary",
+    "body": "- What problem does the thesis address, and why does it matter?\n- What do you do about it, in two or three sentences?\n- What is the main safeguard against wasting time on a question that cannot be answered?\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s2",
+    "title": "2. Background and related work",
+    "body": "### What is already known\n- Group the literature by idea, not by paper.\n\n### What is missing\n- State the gap as a claim you can test, and say how you will check that it is a real gap and not a gap in your search.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s3",
+    "title": "3. Research questions and hypotheses",
+    "body": "| | Question | How you will answer it |\n|---|---|---|\n| RQ1 | | |\n| RQ2 | | |\n\n**H1.** State what you expect and what result would show you are wrong.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s4",
+    "title": "4. Problem formulation and approach",
+    "body": "- Define the task, the data or system, and what is fixed or hidden.\n- Define the conditions or methods you compare, and what differs between them.\n- Define what counts as a success, and which costs or constraints matter.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s5",
+    "title": "5. Evaluation",
+    "body": "- Metrics, and how you will report uncertainty.\n- Thresholds written down and dated **before** the main experiments.\n- Controls and baselines, and why they are fair.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s6",
+    "title": "6. Plan, gates and risks",
+    "body": "| Stage | Weeks | Content | Gate | If the gate fails |\n|---|---|---|---|---|\n| | | | | |\n\n| Risk | Mitigation |\n|---|---|\n| | |\n\nState what you will report under each outcome, including a negative result.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-s7",
+    "title": "7. Data, ethics and safety",
+    "body": "Describe data handling, approvals, and any safety measures for experiments with people, animals, hardware or sensitive data. Delete this section if it does not apply.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  },
+  {
+    "id": "proposal-references",
+    "title": "References",
+    "body": "- Keep the reference list in your reference manager. List here only what you cite in this document.\n",
+    "mark": "new",
+    "updated": "2026-01-01"
+  }
+]

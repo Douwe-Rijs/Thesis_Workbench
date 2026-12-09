@@ -1,0 +1,387 @@
+/* Shared scroll behavior for work surfaces with long or wide content. */
+#app,
+.shell,
+.main-wrap,
+.search-wrap,
+.content,
+.panel,
+.board,
+.board-col,
+.table-wrap,
+.gantt-wrap,
+.notes-layout,
+.note-list,
+.synthesis-layout,
+.synthesis-index,
+.synthesis-source-picker,
+.knowledge-layout,
+.knowledge-map-panel,
+.knowledge-inspector,
+.knowledge-record-list,
+.vault-layout,
+.vault-preview-panel,
+.vault-file-browser,
+.vault-note-preview,
+dialog,
+dialog > form,
+dialog .dialog-body {
+  min-width: 0;
+}
+
+.board,
+.board-col,
+.table-wrap,
+.gantt-wrap,
+.note-list,
+.synthesis-index,
+.synthesis-source-picker,
+.knowledge-inspector,
+.knowledge-record-list,
+.knowledge-gap-queue > div,
+.vault-folders,
+.vault-note-preview pre,
+.vault-warnings ul,
+dialog .dialog-body {
+  min-height: 0;
+  overscroll-behavior: contain;
+  scrollbar-color: #91a9c4 #edf2f8;
+  scrollbar-width: thin;
+  scroll-behavior: auto;
+}
+
+.board {
+  min-width: 0;
+}
+
+.board-col {
+  max-height: min(68vh, 34rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: min(68dvh, 34rem);
+}
+
+.board-col > .col-head {
+  position: sticky;
+  z-index: 2;
+  top: -12px;
+  margin: -4px -3px 12px;
+  padding: 12px 3px 8px;
+  background: #eaf0f6;
+}
+
+.table-wrap {
+  max-height: min(68vh, 44rem);
+  overflow: auto;
+  scrollbar-gutter: stable;
+  max-height: min(68dvh, 44rem);
+}
+
+.table-wrap thead th {
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  box-shadow: 0 1px 0 var(--line);
+}
+
+.gantt-wrap {
+  max-height: min(70vh, 46rem);
+  overflow: auto;
+  max-height: min(70dvh, 46rem);
+}
+
+.gantt-head {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  background: #fff;
+}
+
+.gantt-label {
+  position: sticky;
+  z-index: 2;
+  left: 0;
+  background: #fff;
+  box-shadow: 1px 0 0 var(--line);
+}
+
+.gantt-head > :first-child {
+  position: sticky;
+  z-index: 5;
+  left: 0;
+  background: #fff;
+}
+
+.note-list {
+  max-height: min(70vh, 42rem);
+  overflow: auto;
+  max-height: min(70dvh, 42rem);
+}
+
+.synthesis-index {
+  max-height: min(60vh, 27rem);
+  overflow: auto;
+  max-height: min(60dvh, 27rem);
+}
+
+.synthesis-source-picker {
+  max-height: min(42vh, 25rem);
+  overflow: auto;
+  max-height: min(42dvh, 25rem);
+}
+
+.knowledge-inspector {
+  max-height: min(72vh, 43rem);
+  overflow: auto;
+  max-height: min(72dvh, 43rem);
+}
+
+.knowledge-record-list {
+  max-height: min(70vh, 38rem);
+  overflow: auto;
+  max-height: min(70dvh, 38rem);
+}
+
+.knowledge-gap-queue > div {
+  max-height: min(50vh, 21rem);
+  overflow: auto;
+  max-height: min(50dvh, 21rem);
+}
+
+.vault-folders {
+  max-height: min(70vh, 38rem);
+  overflow: auto;
+  max-height: min(70dvh, 38rem);
+}
+
+.vault-note-preview pre {
+  max-height: min(62vh, 31rem);
+  overflow: auto;
+  max-height: min(62dvh, 31rem);
+}
+
+.vault-warnings ul {
+  max-height: min(34vh, 13rem);
+  overflow: auto;
+  max-height: min(34dvh, 13rem);
+}
+
+[data-scroll-region] {
+  outline-offset: -2px;
+  scroll-padding-block: 8px;
+}
+
+[data-scroll-region]:focus-visible {
+  outline: 2px solid #77b9f3;
+}
+
+[data-scroll-region]::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+[data-scroll-region]::-webkit-scrollbar-track {
+  border-radius: 8px;
+  background: #edf2f8;
+}
+
+[data-scroll-region]::-webkit-scrollbar-thumb {
+  min-height: 32px;
+  border: 3px solid #edf2f8;
+  border-radius: 8px;
+  background: #91a9c4;
+}
+
+[data-scroll-region]::-webkit-scrollbar-thumb:hover {
+  background: #6e8baa;
+}
+
+.sidebar[data-scroll-region] {
+  scrollbar-color: #7290b1 #183b65;
+}
+
+.sidebar[data-scroll-region]::-webkit-scrollbar-track {
+  background: #183b65;
+}
+
+.sidebar[data-scroll-region]::-webkit-scrollbar-thumb {
+  border-color: #183b65;
+  background: #7290b1;
+}
+
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+  max-height: min(92vh, 56rem);
+  max-height: min(92dvh, 56rem);
+  overflow: hidden;
+}
+
+dialog > form {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+dialog .dialog-head,
+dialog .dialog-foot {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+dialog .dialog-body {
+  flex: 1 1 auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #91a9c4 #edf2f8;
+  scrollbar-width: thin;
+}
+
+dialog textarea {
+  max-height: min(44vh, 28rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  max-height: min(44dvh, 28rem);
+}
+
+dialog textarea.note-editor {
+  min-height: min(280px, 28vh);
+  min-height: min(280px, 28dvh);
+}
+
+dialog .dialog-foot {
+  flex-wrap: wrap;
+}
+
+dialog .dialog-foot-actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (max-width: 1200px) {
+  .knowledge-inspector {
+    position: static;
+    max-height: min(68vh, 39rem);
+    max-height: min(68dvh, 39rem);
+  }
+}
+
+@media (max-width: 760px) {
+  .board-col {
+    max-height: min(65vh, 30rem);
+    max-height: min(65dvh, 30rem);
+  }
+
+  .table-wrap {
+    max-height: min(58vh, 28rem);
+    max-height: min(58dvh, 28rem);
+  }
+
+  .gantt-wrap {
+    max-height: min(66vh, 34rem);
+    max-height: min(66dvh, 34rem);
+  }
+
+  .note-list {
+    display: flex;
+    flex-wrap: nowrap;
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .synthesis-index {
+    max-height: min(38vh, 16rem);
+    max-height: min(38dvh, 16rem);
+  }
+
+  .knowledge-inspector {
+    max-height: none;
+  }
+
+  .knowledge-record-list {
+    max-height: min(58vh, 28rem);
+    max-height: min(58dvh, 28rem);
+  }
+
+  .knowledge-gap-queue > div {
+    max-height: min(44vh, 20rem);
+    max-height: min(44dvh, 20rem);
+  }
+
+  .vault-folders {
+    max-height: min(28vh, 14rem);
+    max-height: min(28dvh, 14rem);
+  }
+
+  .vault-note-preview pre {
+    max-height: min(48vh, 24rem);
+    max-height: min(48dvh, 24rem);
+  }
+
+  .vault-warnings ul {
+    max-height: min(30vh, 12rem);
+    max-height: min(30dvh, 12rem);
+  }
+
+  dialog[open] {
+    width: calc(100vw - 22px);
+    max-height: calc(100vh - 20px);
+    max-height: calc(100dvh - 20px);
+    border-radius: 12px;
+  }
+
+  dialog .dialog-head {
+    gap: 12px;
+    padding: 15px 17px;
+  }
+
+  dialog .dialog-body {
+    padding: 17px;
+  }
+
+  dialog .dialog-foot {
+    gap: 10px;
+    padding: 12px 17px;
+  }
+
+  dialog textarea {
+    max-height: min(38vh, 22rem);
+    max-height: min(38dvh, 22rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll-region] {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .board,
+  .board-col,
+  .table-wrap,
+  .gantt-wrap,
+  .note-list,
+  .synthesis-index,
+  .synthesis-source-picker,
+  .knowledge-inspector,
+  .knowledge-record-list,
+  .knowledge-gap-queue > div,
+  .vault-folders,
+  .vault-note-preview pre,
+  .vault-warnings ul {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .board-col > .col-head,
+  .table-wrap thead th,
+  .gantt-head,
+  .gantt-label,
+  .gantt-head > :first-child {
+    position: static;
+    box-shadow: none;
+  }
+}

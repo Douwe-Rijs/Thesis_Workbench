@@ -1,0 +1,104 @@
+{
+ "version": "1.0",
+ "protocolDate": "",
+ "note": "Template. Edit these queries in the desk (Run search, Edit queries). Each query is a list of groups: groups are joined with AND, terms inside a group with OR. Replace the placeholder terms before you run anything.",
+ "topics": [
+  {
+   "id": "T1",
+   "name": "Core concept (replace)",
+   "purpose": "The central idea of your thesis. Write at least five phrasings of the same question.",
+   "rq": "RQ1",
+   "queries": [
+    {
+     "id": "T1.1",
+     "groups": [
+      [
+       "your main concept",
+       "a synonym of it"
+      ],
+      [
+       "your setting or application"
+      ]
+     ]
+    },
+    {
+     "id": "T1.2",
+     "groups": [
+      [
+       "another phrasing of the concept"
+      ],
+      [
+       "method or approach"
+      ]
+     ]
+    },
+    {
+     "id": "T1.3",
+     "groups": [
+      [
+       "main concept",
+       "related term"
+      ],
+      [
+       "evaluation",
+       "benchmark"
+      ]
+     ]
+    },
+    {
+     "id": "T1.4",
+     "groups": [
+      [
+       "the problem as a practitioner states it"
+      ],
+      [
+       "solution",
+       "technique"
+      ]
+     ]
+    },
+    {
+     "id": "T1.5",
+     "groups": [
+      [
+       "broader concept"
+      ],
+      [
+       "your setting"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gap stress tests",
+   "purpose": "Try to falsify your novelty claim: is there prior work that already does what you plan?",
+   "rq": "RQ1",
+   "queries": [
+    {
+     "id": "G.1",
+     "groups": [
+      [
+       "what you plan to do"
+      ],
+      [
+       "in your setting"
+      ]
+     ]
+    },
+    {
+     "id": "G.2",
+     "groups": [
+      [
+       "a narrower version of your idea"
+      ],
+      [
+       "method"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

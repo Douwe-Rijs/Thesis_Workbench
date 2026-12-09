@@ -1,0 +1,64 @@
+#tour-root[hidden]{display:none}
+.tour-layer{position:fixed;inset:0;z-index:120;isolation:isolate}
+.tour-shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:auto}
+.tour-shade path{fill:#142f527a;stroke:#f4f8ff66;stroke-width:1.4;fill-rule:evenodd}
+.tour-card{position:fixed;left:12px;top:12px;width:min(366px,calc(100vw - 24px));max-height:calc(100dvh - 24px);display:flex;flex-direction:column;overflow:hidden;visibility:hidden;background:#fff;border:1px solid #bccfe5;border-radius:11px;box-shadow:0 12px 40px #1233582e;color:var(--text)}
+.tour-card[data-placement]{visibility:visible}
+.tour-card.tour-chooser{width:min(520px,calc(100vw - 24px))}
+.tour-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px 15px;border-bottom:1px solid #e2e9f3;flex-shrink:0}
+.tour-card-head>div{min-width:0}
+.tour-card-head>div>span{font-size:10px;color:var(--muted)}
+.tour-card-head h2{font-size:21px;color:var(--ink);line-height:1.5;margin-top:4px;max-width:29ch}
+.tour-card-head>.icon-btn{width:27px;height:27px;border:0;background:#f0f5fb;flex:none}
+.tour-card-head>.icon-btn .icon{width:15px;height:15px}
+.tour-card-title{display:flex;flex-direction:column;gap:7px}
+.tour-card-title>.text-btn{display:flex;align-items:center;gap:3px;font-size:10px}
+.tour-card-title>.text-btn .icon{width:13px;height:13px}
+.tour-card-title>span{font-size:10px;color:var(--muted);line-height:1.7}
+.tour-card-body{padding:19px 20px 21px;overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-gutter:stable;flex:1;scrollbar-width:thin;scrollbar-color:#9aafc9 #f2f6fc}
+.tour-card-body:focus-visible{outline:2px solid #77b9f3;outline-offset:-3px}
+.tour-card-body>h2{font-size:21px;line-height:1.45;color:var(--ink);letter-spacing:-.35px;margin:5px 0 12px;max-width:28ch}
+.tour-card-body h2:focus{outline:none}
+.tour-step-count{font-size:10px;color:var(--blue);font-variant-numeric:tabular-nums}
+.tour-lead{font-size:12px;line-height:1.95;color:#50657e;max-width:70ch}
+.tour-reason{margin-top:17px;padding:12px 14px;border-left:3px solid #1767ba;background:#edf5ff}
+.tour-reason h3,.tour-try h3{font-size:11px;font-weight:600;color:var(--ink)}
+.tour-reason p,.tour-try p{font-size:11px;line-height:1.9;color:#56708c;margin-top:6px}
+.tour-try{padding-top:14px;margin-top:16px;border-top:1px solid #e2e9f3}
+.tour-card-foot{display:flex;align-items:center;justify-content:space-between;gap:13px;padding:12px 20px 15px;border-top:1px solid #dce7f4;background:#fafcff;flex-shrink:0}
+.tour-card-foot>span{font-size:10px;color:var(--muted)}
+.tour-card-foot-step{display:block}
+.tour-card-controls{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-top:12px}
+.tour-card-controls .btn{min-width:74px;font-size:11px}
+.tour-card-controls .icon{width:15px;height:15px}
+.tour-progress{display:flex;align-items:center;gap:5px;max-width:100%;overflow:auto;padding:3px 1px;scrollbar-width:thin;scrollbar-color:#9aafc9 #f2f6fc}
+.tour-progress button{width:15px;height:16px;background:none;border:0;border-radius:3px;padding:4px;flex:none}
+.tour-progress button>span{display:block;width:7px;height:7px;border-radius:50%;background:#c3d2e5}
+.tour-progress button.active>span{background:#1767ba;box-shadow:0 0 0 3px #e5f0ff}
+.tour-progress button:hover>span{background:#6e9cc9}
+.tour-choices{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.tour-choice{display:block;text-align:left;width:100%;padding:14px 15px;border:1px solid #d5e1ef;border-radius:7px;background:#fff}
+.tour-choice:hover{background:#f2f7ff;border-color:#91b0d2}
+.tour-choice strong{display:block;font-size:13px;line-height:1.65;color:var(--ink)}
+.tour-choice>span{display:block;font-size:11px;line-height:1.85;color:var(--muted);margin-top:6px}
+.tour-choice small{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--blue);margin-top:10px}
+.tour-choice small>.icon{width:14px;height:14px;margin-left:auto}
+.tour-guide{padding:22px 24px;margin-bottom:23px;overflow:hidden}
+.tour-guide>div:first-child>h2{font-size:18px;color:var(--ink)}
+.tour-guide>div:first-child>p{font-size:12px;color:var(--muted);line-height:1.9;margin-top:7px;max-width:75ch}
+.tour-guide-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px;margin-top:20px}
+.tour-guide-route{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:7px;background:none;border:0;border-top:2px solid #c5d8ef;padding:14px 0 0;min-width:0}
+.tour-guide-route:hover{border-color:var(--blue)}
+.tour-guide-route>strong{font-size:13px;line-height:1.7;color:var(--ink);max-width:35ch}
+.tour-guide-route>span{font-size:11px;line-height:1.9;color:var(--muted);flex:1}
+.tour-guide-route>small{display:flex;align-items:center;gap:8px;font-size:10px;color:var(--blue);margin-top:5px}
+.tour-guide-route .icon{width:14px;height:14px}
+.tour-card[data-direction="next"]{animation:tour-next .18s ease-out}
+.tour-card[data-direction="back"]{animation:tour-back .18s ease-out}
+@keyframes tour-next{from{opacity:.45;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+@keyframes tour-back{from{opacity:.45;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:1000px){.tour-guide-routes{grid-template-columns:1fr;gap:17px}.tour-guide-route{padding-top:11px;gap:4px}}
+@media(max-width:760px){.tour-card-head{padding:14px 17px 12px}.tour-card-head h2{font-size:19px}.tour-card-body{padding:16px 17px 18px}.tour-card-body>h2{font-size:20px}.tour-card-foot{padding:11px 17px 13px}.tour-lead{font-size:11px;line-height:1.95}.tour-reason p,.tour-try p{font-size:10px}.tour-guide{padding:18px}.tour-guide>div:first-child>h2{font-size:17px}.tour-guide-route>span{font-size:10px}.tour-choice{padding:12px}.tour-choice strong{font-size:12px}.tour-choice>span{font-size:10px}}
+@media(max-height:540px){.tour-card-head{padding-top:11px;padding-bottom:10px}.tour-card-body{padding-top:12px;padding-bottom:14px}.tour-card-foot{padding-top:10px;padding-bottom:11px}.tour-reason{margin-top:12px}.tour-card-controls{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.tour-card{animation:none!important}}
+@media print{#tour-root,.tour-guide,.topbar [data-action="take-tour"]{display:none!important}}
